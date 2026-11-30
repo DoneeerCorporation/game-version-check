@@ -1,6 +1,6 @@
 {
   "android": "1.0.1",
-  "apple": "1.0",
+  "apple": "1.0.1",
   "android-force": true,
-  "apple-force": false
+  "apple-force": true
 }
